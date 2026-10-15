@@ -15,6 +15,9 @@ We examined how different levels of memory work together, from fast CPU register
 - Contributed to creating a presentation and an educational video about memory hierarchy.
 - Used GitHub as a collaboration tool during the project.
 
+
 ### What I Learned
 I learned how the memory hierarchy helps computers operate efficiently. I gained a better understanding of why computers use different types of memory and how each technology has its own advantages and disadvantages.
 
+### Report
+[Prosjekt_i_datamaskinarkitektur___gruppe_1.pdf](https://github.com/user-attachments/files/33494207/Prosjekt_i_datamaskinarkitektur___gruppe_1.pdf)
