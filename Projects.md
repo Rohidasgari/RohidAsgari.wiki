@@ -1,20 +1,21 @@
-## LEGO racer-robot
+## LEGO Racing Robot
 
-**Prosjekt:** Programmering og robotikk  
-**Språk:** Python  
-**Teknologi:** LEGO SPIKE
+**Project:** Programming and Robotics  
+**Language:** Python  
+**Technology:** LEGO SPIKE
 
-### Om prosjektet
-I dette prosjektet jobbet jeg med å bygge og programmere en LEGO-robot som skulle følge en svart linje på en bane. Banen hadde flere svinger og krysningspunkter, og roboten skulle konkurrere mot andre gruppers roboter.
+### About the Project
+In this project, I worked on building and programming a LEGO robot that could follow a black line on a track. The track had several turns and intersections, and the robot competed against robots built by other groups.
 
-### Hva jeg jobbet med
-- Programmering av roboten i Python.
-- Bruk av fargesensor for å følge banen.
-- Testing og justering av robotens bevegelser.
-- Feilsøking og forbedring av løsningen for å gjøre roboten mer robust.
-- Utvikling av en robot som kunne håndtere en mer kompleks bane.
 
-### Hva jeg lærte
-Gjennom prosjektet fikk jeg praktisk erfaring med robotikk, sensorer og programmering i Python. Jeg lærte også hvor viktig testing og feilsøking er når et program skal fungere i den fysiske verdenen, der små endringer kan påvirke resultatet.
+### What I Worked On
+- Programming the robot in Python.
+- Using color sensors to follow the track.
+- Testing and adjusting the robot's movements.
+- Troubleshooting and improving the solution to make the robot more robust.
+- Developing a robot that could handle a more complex track.
 
-Prosjektet ga meg erfaring med å bruke programmering til å løse praktiske problemer og forbedre en løsning gjennom testing.
+### What I Learned
+Through this project, I gained practical experience with robotics, sensors, and Python programming. I also learned how important testing and troubleshooting are when developing a program that must work in the physical world, where small changes can affect the results.
+
+The project gave me experience in using programming to solve practical problems and improve a solution through testing.
