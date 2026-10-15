@@ -1,6 +1,7 @@
 ## Rohid Asgari—computer engineering eportfolio
 
 ### About me
+
 Currently studying computer engineering at NTNU while documenting my journey. 
 This site covers my academics, school-projects and personal projects.
 
