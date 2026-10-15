@@ -7,7 +7,7 @@
 ### About the Project
 In this project, I worked on creating a digital clock using Java. The clock displays the time in hours, minutes and seconds, using the 24-hour format.
 
-The program consists of two classes: `NumberDisplay` and `ClockDisplay`. The `NumberDisplay` class handles individual time values and makes sure they stay within the correct limits. The `ClockDisplay` class combines the hours, minutes and seconds to display the full time.
+The program consists of two classes: NumberDisplay and ClockDisplay. The NumberDisplay class handles individual time values and makes sure they stay within the correct limits. The ClockDisplay class combines the hours, minutes and seconds to display the full time.
 
 ### What I Worked On
 - Created classes to represent the different parts of a digital clock.
